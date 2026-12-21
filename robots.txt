@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /originals/
-# Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: https://abeni16.github.io/heritage-barbershop/sitemap.xml
