@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /originals/
+# Sitemap: https://YOUR-DOMAIN/sitemap.xml
