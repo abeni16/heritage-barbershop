@@ -36,7 +36,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Ethiopic:wght@400;500;700&family=Noto+Serif+Ethiopic:wght@600;700&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Ethiopic:wght@400;500;700&family=Noto+Serif+Ethiopic:wght@600;700&display=swap"></noscript>
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
 
   <!-- Structured data for Google -->
   <script type="application/ld+json">
@@ -63,6 +63,7 @@
       "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
       "opens": "07:00", "closes": "22:00"
     }],
+    "award": "Recognition for Successful Startups, Sheger Entrepreneurs Association",
     "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "202" },
     "amenityFeature": [
       { "@type": "LocationFeatureSpecification", "name": "Wheelchair-accessible entrance", "value": true },
@@ -99,6 +100,7 @@
     <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
     <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-seal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9.5" r="6.5"/><path d="M9.2 9.6l2 2 3.6-3.9M8.3 15l-1.3 6 5-2.6 5 2.6-1.3-6"/></g></symbol>
     <symbol id="i-sms" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></symbol>
   </svg>
 
@@ -121,6 +123,7 @@
       </a>
       <nav class="nav" id="nav" aria-label="Main">
         <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#certified" data-i18n="nav.certified">Certified</a>
         <a href="#services" data-i18n="nav.services">Services</a>
         <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
         <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
@@ -143,6 +146,7 @@
   <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
     <nav>
       <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#certified" data-i18n="nav.certified">Certified</a>
       <a href="#services" data-i18n="nav.services">Services</a>
       <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
       <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
@@ -180,16 +184,21 @@
             <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
             <span data-i18n="hero.rating">4.9 rating · 202 Google reviews</span>
           </a>
+          <a class="chip" href="#certified"><svg class="chip__seal" aria-hidden="true"><use href="#i-seal"/></svg><span data-i18n="hero.cert">Certified barber</span></a>
           <span class="chip status" id="status"><i class="status__dot"></i><span class="status__text">Open daily 7 AM – 10 PM</span></span>
         </div>
       </div>
 
-      <div class="hero__badge" aria-hidden="true">
-        <svg viewBox="0 0 200 200" class="hero__badge-ring">
-          <defs><path id="circlePath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
-          <text><textPath href="#circlePath">HERITAGE • BARBER SHOP • ADDIS ABABA • EST. EXCELLENCE • </textPath></text>
-        </svg>
-        <svg class="hero__badge-mark"><use href="#mark"/></svg>
+      <div class="hero__stage" aria-hidden="true">
+        <div class="hero__photo hero__photo--back" data-depth="14"><img src="assets/img/vip-sm.webp" alt="" width="600" height="800" loading="lazy" decoding="async"></div>
+        <div class="hero__photo hero__photo--front" data-depth="30"><img src="assets/img/cut1.webp" alt="" width="800" height="1580" loading="lazy" decoding="async"></div>
+        <div class="hero__badge" aria-hidden="true">
+          <svg viewBox="0 0 200 200" class="hero__badge-ring">
+            <defs><path id="circlePath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+            <text><textPath href="#circlePath">HERITAGE • BARBER SHOP • ADDIS ABABA • EST. EXCELLENCE • </textPath></text>
+          </svg>
+          <svg class="hero__badge-mark"><use href="#mark"/></svg>
+        </div>
       </div>
 
       <div class="pole" aria-hidden="true"><i></i></div>
@@ -227,6 +236,43 @@
             <div class="stat" data-reveal><b><span data-count="7">0</span></b><span data-i18n="about.s3">Days a week</span></div>
             <div class="stat" data-reveal><b><span data-count="15">0</span><i>h</i></b><span data-i18n="about.s4">Open daily</span></div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="section certs" id="certified">
+      <div class="container">
+        <div class="certs__head">
+          <div>
+            <p class="eyebrow" data-reveal><span class="line"></span><span data-i18n="cert.eyebrow">Certified &amp; Licensed</span></p>
+            <h2 class="h2" data-reveal data-i18n-html="cert.title">Trained, <em>certified</em>, trusted</h2>
+          </div>
+          <p class="section__sub" data-reveal data-i18n="cert.sub">Our owner and barber, Demis Tadese, trained with Wahl Professional and worked for years at Elegance Hair Salon &amp; Spa. Open any certificate to see it up close.</p>
+        </div>
+        <div class="certs__grid">
+          <div class="certs__wall">
+            <button type="button" class="cert cert--wahl" data-reveal data-full="assets/img/cert-wahl.webp" data-cap="cert.wahl">
+              <span class="cert__frame"><img src="assets/img/cert-wahl-sm.webp" alt="Wahl Professional certificate of participation, Wahl Barber Training, Ethiopia 2023" width="640" height="416" loading="lazy" decoding="async"></span>
+              <span class="cert__cap"><small data-i18n="cert.wahl.k">Certificate of participation</small><b data-i18n="cert.wahl.t">Wahl Professional</b><span data-i18n="cert.wahl.d">Wahl Barber Training, Ethiopia 2023</span></span>
+            </button>
+            <button type="button" class="cert cert--elegance" data-reveal data-full="assets/img/cert-elegance.webp" data-cap="cert.elegance">
+              <span class="cert__frame"><img src="assets/img/cert-elegance-sm.webp" alt="Work experience letter from Elegance Hair Salon and Spa, in Amharic" width="640" height="896" loading="lazy" decoding="async"></span>
+              <span class="cert__cap"><small data-i18n="cert.elegance.k">Work experience letter</small><b data-i18n="cert.elegance.t">Elegance Hair Salon &amp; Spa</b><span data-i18n="cert.elegance.d">Haircutting, 2010–2016 (Ethiopian calendar)</span></span>
+            </button>
+            <button type="button" class="cert cert--startup" data-reveal data-full="assets/img/cert-startup.webp" data-cap="cert.startup">
+              <span class="cert__frame"><img src="assets/img/cert-startup-sm.webp" alt="Recognition for Successful Startups, presented to Heritage Barbershop by Sheger Entrepreneurs Association" width="640" height="421" loading="lazy" decoding="async"></span>
+              <span class="cert__cap"><small data-i18n="cert.startup.k">Awarded to Heritage</small><b data-i18n="cert.startup.t">Sheger Entrepreneurs Association</b><span data-i18n="cert.startup.d">Recognition for Successful Startups</span></span>
+            </button>
+            <button type="button" class="cert cert--edi" data-reveal data-full="assets/img/cert-edi.webp" data-cap="cert.edi">
+              <span class="cert__frame"><img src="assets/img/cert-edi-sm.webp" alt="Certificate of participation awarded to Demis Tadese, Entrepreneurship Training Workshop, October 2023" width="640" height="443" loading="lazy" decoding="async"></span>
+              <span class="cert__cap"><small data-i18n="cert.edi.k">Certificate of participation</small><b data-i18n="cert.edi.t">Entrepreneurship Development Institute</b><span data-i18n="cert.edi.d">Entrepreneurship Training Workshop, October 2023</span></span>
+            </button>
+          </div>
+          <ul class="licences">
+            <li data-reveal><svg aria-hidden="true"><use href="#i-seal"/></svg><div><b data-i18n="cert.lic.t">Licensed business</b><span data-i18n="cert.lic.d">Addis Ababa City Administration Trade Bureau</span></div></li>
+            <li data-reveal><svg aria-hidden="true"><use href="#i-seal"/></svg><div><b data-i18n="cert.hyg.t">Hygiene and sanitation certificate</b><span data-i18n="cert.hyg.d">Addis Ababa Food and Drug Authority</span></div></li>
+          </ul>
         </div>
       </div>
     </section>
@@ -326,15 +372,20 @@
         <div class="section__head">
           <p class="eyebrow" data-reveal><span class="line"></span><span data-i18n="gal.eyebrow">Gallery</span></p>
           <h2 class="h2" data-reveal data-i18n-html="gal.title">Fresh cuts &amp; <em>our space</em></h2>
+          <div class="filters" role="group" aria-label="Gallery filter" data-reveal>
+            <button type="button" data-filter="all" aria-pressed="true" data-i18n="gal.all">All</button>
+            <button type="button" data-filter="cut" aria-pressed="false" data-i18n="gal.cuts">Haircuts</button>
+            <button type="button" data-filter="space" aria-pressed="false" data-i18n="gal.space">The shop</button>
+          </div>
         </div>
         <div class="bento">
-          <button class="bento__item bento__item--tall" data-reveal data-full="assets/img/cut1.webp"><img src="assets/img/cut1.webp" alt="Textured curly top with tapered sides and full beard" width="800" height="1580" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
-          <button class="bento__item bento__item--wide" data-reveal data-full="assets/img/floor.webp"><img src="assets/img/floor.webp" alt="Main floor with rows of black barber chairs" width="1100" height="1467" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
-          <button class="bento__item" data-reveal data-full="assets/img/cut2.webp"><img src="assets/img/cut2.webp" alt="Low fade with sponge-twist top and lined beard" width="800" height="1067" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
-          <button class="bento__item" data-reveal data-full="assets/img/vip.webp"><img src="assets/img/vip-sm.webp" alt="VIP private room with ambient lighting and wash station" width="600" height="800" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
-          <button class="bento__item bento__item--tall" data-reveal data-full="assets/img/reception.webp"><img src="assets/img/reception-sm.webp" alt="Reception with gold Heritage Barber Shop logo" width="600" height="800" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
-          <button class="bento__item" data-reveal data-full="assets/img/cut3.webp"><img src="assets/img/cut3.webp" alt="High-top fade with sharp line-up" width="800" height="1067" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
-          <button class="bento__item" data-reveal data-full="assets/img/salon.webp"><img src="assets/img/salon-sm.webp" alt="Grooming products shelf and barber stations" width="600" height="800" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
+          <button class="bento__item bento__item--tall" data-reveal data-cat="cut" data-full="assets/img/cut1.webp"><img src="assets/img/cut1.webp" alt="Textured curly top with tapered sides and full beard" width="800" height="1580" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
+          <button class="bento__item bento__item--wide" data-reveal data-cat="space" data-full="assets/img/floor.webp"><img src="assets/img/floor.webp" alt="Main floor with rows of black barber chairs" width="1100" height="1467" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
+          <button class="bento__item" data-reveal data-cat="cut" data-full="assets/img/cut2.webp"><img src="assets/img/cut2.webp" alt="Low fade with sponge-twist top and lined beard" width="800" height="1067" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
+          <button class="bento__item" data-reveal data-cat="space" data-full="assets/img/vip.webp"><img src="assets/img/vip-sm.webp" alt="VIP private room with ambient lighting and wash station" width="600" height="800" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
+          <button class="bento__item bento__item--tall" data-reveal data-cat="space" data-full="assets/img/reception.webp"><img src="assets/img/reception-sm.webp" alt="Reception with gold Heritage Barber Shop logo" width="600" height="800" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
+          <button class="bento__item" data-reveal data-cat="cut" data-full="assets/img/cut3.webp"><img src="assets/img/cut3.webp" alt="High-top fade with sharp line-up" width="800" height="1067" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
+          <button class="bento__item" data-reveal data-cat="space" data-full="assets/img/salon.webp"><img src="assets/img/salon-sm.webp" alt="Grooming products shelf and barber stations" width="600" height="800" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
         </div>
       </div>
     </section>
@@ -372,6 +423,7 @@
 
         <form class="booking" id="booking" novalidate data-reveal>
           <div class="booking__main">
+            <div class="bprog" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
             <fieldset class="step">
               <legend><b>1</b><span data-i18n="book.step1">Choose a service</span></legend>
               <div class="svc-pick" id="svcPick">
@@ -466,6 +518,7 @@
       </div>
       <div>
         <h4 data-i18n="ft.links">Explore</h4>
+        <a href="#certified" data-i18n="nav.certified">Certified</a>
         <a href="#services" data-i18n="nav.services">Services</a>
         <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
         <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
@@ -499,13 +552,13 @@
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
     <button class="lightbox__close" aria-label="Close">×</button>
     <button class="lightbox__nav lightbox__prev" aria-label="Previous">‹</button>
-    <img alt="">
+    <figure class="lightbox__fig"><img alt=""><figcaption class="lightbox__cap"></figcaption></figure>
     <button class="lightbox__nav lightbox__next" aria-label="Next">›</button>
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/i18n.js?v=2" defer></script>
-  <script src="js/main.js?v=3" defer></script>
+  <script src="js/i18n.js?v=3" defer></script>
+  <script src="js/main.js?v=4" defer></script>
 </body>
 </html>

@@ -5,7 +5,7 @@ window.I18N = {
       title: "Heritage Barber Shop | Premium Men's Barber in Addis Ababa · Book Online",
       desc: "Heritage Barber Shop on Cameroon St, Addis Ababa — precision fades, hot-razor shaves, beard sculpting, shampoo & scalp treatment and a private VIP suite. Rated 4.9★ by 202 clients. Open daily 7 AM–10 PM."
     },
-    nav: { about: "About", services: "Services", gallery: "Gallery", reviews: "Reviews", contact: "Contact", book: "Book Now" },
+    nav: { about: "About", certified: "Certified", services: "Services", gallery: "Gallery", reviews: "Reviews", contact: "Contact", book: "Book Now" },
     hero: {
       eyebrow: "Premium Men's Grooming · Addis Ababa",
       t1: "Sharp cuts.",
@@ -14,7 +14,8 @@ window.I18N = {
       book: "Book Appointment",
       call: "Call Now",
       rating: "4.9 rating · 202 Google reviews",
-      scroll: "Scroll"
+      scroll: "Scroll",
+      cert: "Certified barber"
     },
     status: { open: "Open now · until 10 PM", closed: "Closed · Opens 7 AM" },
     mq: { 1: "Haircuts", 2: "Skin Fades", 3: "Beard Sculpt", 4: "Hot Razor Shave", 5: "Scalp Treatment", 6: "VIP Suite" },
@@ -24,6 +25,17 @@ window.I18N = {
       p1: "Heritage Barber Shop is a men's grooming studio in the heart of Addis Ababa, located in Amnen Apartment on Cameroon Street. Our skilled barbers combine classic techniques with modern style to give every client a cut that fits who they are.",
       p2: "From fresh razors and strict hygiene to great coffee and a private VIP suite, every detail is designed so you walk out looking sharp and feeling relaxed.",
       s1: "Google rating", s2: "Happy reviews", s3: "Days a week", s4: "Open daily"
+    },
+    cert: {
+      eyebrow: "Certified & Licensed",
+      title: "Trained, <em>certified</em>, trusted",
+      sub: "Our owner and barber, Demis Tadese, trained with Wahl Professional and worked for years at Elegance Hair Salon & Spa. Open any certificate to see it up close.",
+      wahl: { k: "Certificate of participation", t: "Wahl Professional", d: "Wahl Barber Training, Ethiopia 2023" },
+      elegance: { k: "Work experience letter", t: "Elegance Hair Salon & Spa", d: "Haircutting, 2010–2016 (Ethiopian calendar)" },
+      startup: { k: "Awarded to Heritage", t: "Sheger Entrepreneurs Association", d: "Recognition for Successful Startups" },
+      edi: { k: "Certificate of participation", t: "Entrepreneurship Development Institute", d: "Entrepreneurship Training Workshop, October 2023" },
+      lic: { t: "Licensed business", d: "Addis Ababa City Administration Trade Bureau" },
+      hyg: { t: "Hygiene and sanitation certificate", d: "Addis Ababa Food and Drug Authority" }
     },
     svc: {
       eyebrow: "Services",
@@ -46,7 +58,7 @@ window.I18N = {
       f3: { t: "Great coffee", d: "Relax in our lounge with a fresh cup while you wait." },
       f4: { t: "Accessible for all", d: "Wheelchair-accessible entrance, parking and restroom." }
     },
-    gal: { eyebrow: "Gallery", title: "Fresh cuts &amp; <em>our space</em>" },
+    gal: { eyebrow: "Gallery", title: "Fresh cuts &amp; <em>our space</em>", all: "All", cuts: "Haircuts", space: "The shop" },
     rev: {
       eyebrow: "Reviews",
       title: "What clients <em>keep saying</em>",
@@ -91,7 +103,7 @@ window.I18N = {
       title: "ሄሪቴጅ ባርበር ሾፕ | በአዲስ አበባ ምርጥ የወንዶች ፀጉር ቤት · በኦንላይን ቀጠሮ ይያዙ",
       desc: "ሄሪቴጅ ባርበር ሾፕ — ካሜሩን ጎዳና፣ አዲስ አበባ። ፌድ፣ በምላጭ መላጨት፣ የጢም ማስተካከያ፣ ሻምፖና የራስ ቆዳ ህክምና እና የቪአይፒ ክፍል። በ202 ደንበኞች 4.9★። በየቀኑ ክፍት።"
     },
-    nav: { about: "ስለ እኛ", services: "አገልግሎቶች", gallery: "ጋለሪ", reviews: "አስተያየቶች", contact: "አድራሻ", book: "ቀጠሮ ይያዙ" },
+    nav: { about: "ስለ እኛ", certified: "ሰርተፊኬት", services: "አገልግሎቶች", gallery: "ጋለሪ", reviews: "አስተያየቶች", contact: "አድራሻ", book: "ቀጠሮ ይያዙ" },
     hero: {
       eyebrow: "ዘመናዊ የወንዶች ፀጉር ቤት · አዲስ አበባ",
       t1: "ጥርት ያለ ቁርጥ።",
@@ -100,7 +112,8 @@ window.I18N = {
       book: "ቀጠሮ ይያዙ",
       call: "አሁኑኑ ይደውሉ",
       rating: "4.9 ደረጃ · 202 የGoogle ግምገማዎች",
-      scroll: "ወደ ታች"
+      scroll: "ወደ ታች",
+      cert: "ሰርተፊኬት ያለው ባለሙያ"
     },
     status: { open: "አሁን ክፍት ነው · እስከ ምሽቱ 4 ሰዓት", closed: "ዝግ ነው · ጠዋት 1 ሰዓት ይከፈታል" },
     mq: { 1: "የፀጉር ቁርጥ", 2: "ስኪን ፌድ", 3: "የጢም ቅርፅ", 4: "የምላጭ መላጨት", 5: "የራስ ቆዳ ህክምና", 6: "ቪአይፒ ክፍል" },
@@ -110,6 +123,17 @@ window.I18N = {
       p1: "ሄሪቴጅ ባርበር ሾፕ በአዲስ አበባ እምብርት፣ ካሜሩን ጎዳና በአምነን አፓርትመንት ውስጥ የሚገኝ የወንዶች የውበት ማዕከል ነው። ባለሙያ ፀጉር አስተካካዮቻችን የቆየውን ጥበብ ከዘመናዊ ስታይል ጋር በማዋሃድ ለእያንዳንዱ ደንበኛ የሚስማማ ቁርጥ ያቀርባሉ።",
       p2: "ከአዲስ ምላጭና ጥብቅ ንፅህና እስከ ጣፋጭ ቡናና የግል ቪአይፒ ክፍል ድረስ፣ እያንዳንዱ ዝርዝር ያማረና የተዝናና ሆነው እንዲወጡ ተደርጎ ተዘጋጅቷል።",
       s1: "የGoogle ደረጃ", s2: "ግምገማዎች", s3: "ቀናት በሳምንት", s4: "ሰዓታት በቀን"
+    },
+    cert: {
+      eyebrow: "ሰርተፊኬትና ፈቃድ",
+      title: "የሰለጠነ፣ <em>ሰርተፊኬት</em> ያለው፣ የታመነ",
+      sub: "ባለቤቱና ፀጉር አስተካካዩ ደምስ ታደሰ የWahl Professional ስልጠና ወስዷል፤ በኤሌጋንስ የፀጉር ሳሎንና ስፓም ለዓመታት ሰርቷል። በቅርበት ለማየት ማንኛውንም ሰርተፊኬት ይክፈቱ።",
+      wahl: { k: "የተሳትፎ ሰርተፊኬት", t: "Wahl Professional", d: "የWahl የፀጉር አስተካካዮች ስልጠና፣ ኢትዮጵያ 2023 እ.ኤ.አ." },
+      elegance: { k: "የስራ ልምድ ምስክር ወረቀት", t: "ኤሌጋንስ የፀጉር ሳሎንና ስፓ", d: "በፀጉር ቁርጥ ሙያ፣ ከ2010–2016 ዓ.ም." },
+      startup: { k: "ለሄሪቴጅ የተሰጠ", t: "ሸገር ኢንተርፕረነርስ አሶሴሽን", d: "ለስኬታማ ጀማሪ ንግዶች የተሰጠ እውቅና" },
+      edi: { k: "የተሳትፎ ሰርተፊኬት", t: "የኢንተርፕርነርሺፕ ልማት ኢንስቲትዩት", d: "የኢንተርፕርነርሺፕ ስልጠና፣ ኦክቶበር 2023 እ.ኤ.አ." },
+      lic: { t: "ህጋዊ የንግድ ፈቃድ", d: "የአዲስ አበባ ከተማ አስተዳደር ንግድ ቢሮ" },
+      hyg: { t: "የንፅህና ብቃት ማረጋገጫ", d: "የአዲስ አበባ ምግብና መድኃኒት ባለስልጣን" }
     },
     svc: {
       eyebrow: "አገልግሎቶች",
@@ -132,7 +156,7 @@ window.I18N = {
       f3: { t: "ጣፋጭ ቡና", d: "ተራዎን እየጠበቁ በማረፊያችን ትኩስ ቡና ይጠጡ።" },
       f4: { t: "ለሁሉም ተደራሽ", d: "ለዊልቸር ተጠቃሚዎች ምቹ መግቢያ፣ የመኪና ማቆሚያና መፀዳጃ ቤት።" }
     },
-    gal: { eyebrow: "ጋለሪ", title: "አዳዲስ ቁርጦችና <em>ቦታችን</em>" },
+    gal: { eyebrow: "ጋለሪ", title: "አዳዲስ ቁርጦችና <em>ቦታችን</em>", all: "ሁሉም", cuts: "የፀጉር ቁርጥ", space: "ቦታችን" },
     rev: {
       eyebrow: "አስተያየቶች",
       title: "ደንበኞቻችን <em>ደጋግመው የሚሉት</em>",
@@ -177,7 +201,7 @@ window.I18N = {
       title: "Heritage Barber Shop | Mana Rifeensaa Dhiirotaa Finfinnee · Beellama Toora Interneetiin",
       desc: "Heritage Barber Shop — Daandii Kaameruun, Finfinnee. Faadii, haaduu, areeda miidhagsuu, shaampoo fi yaala gogaa mataa, akkasumas kutaa VIP. Maamiltoota 202n 4.9★. Guyyaa hunda banaadha."
     },
-    nav: { about: "Waa'ee Keenya", services: "Tajaajila", gallery: "Gaalarii", reviews: "Yaada", contact: "Quunnamtii", book: "Beellama Qabadhu" },
+    nav: { about: "Waa'ee Keenya", certified: "Ragaa", services: "Tajaajila", gallery: "Gaalarii", reviews: "Yaada", contact: "Quunnamtii", book: "Beellama Qabadhu" },
     hero: {
       eyebrow: "Miidhagina Dhiirotaa Sadarkaa Olaanaa · Finfinnee",
       t1: "Muraa qulqulluu.",
@@ -186,7 +210,8 @@ window.I18N = {
       book: "Beellama Qabadhu",
       call: "Amma Bilbili",
       rating: "Sadarkaa 4.9 · Yaada Google 202",
-      scroll: "Gadi"
+      scroll: "Gadi",
+      cert: "Ogeessa ragaa qabu"
     },
     status: { open: "Amma banaadha · hanga galgala 4", closed: "Cufaadha · Ganama sa'aatii 1 banama" },
     mq: { 1: "Muraa Rifeensaa", 2: "Faadii Gogaa", 3: "Areeda Bocuu", 4: "Haaduu Fooxaa Ho'aa", 5: "Yaala Gogaa Mataa", 6: "Kutaa VIP" },
@@ -196,6 +221,17 @@ window.I18N = {
       p1: "Heritage Barber Shop giddu-gala Finfinnee, Daandii Kaameruun irratti, Amnen Apartment keessatti kan argamu mana miidhagina dhiirotaati. Ogeeyyiin rifeensa keenyaa mala durii fi akkaataa ammayyaa walitti makuun maamila hundaaf muraa isaaf ta'u kennu.",
       p2: "Haaduu haaraa fi qulqullina cimaa irraa kaasee hanga buna mi'aawaa fi kutaa VIP dhuunfaatti, wanti hundi akka ati bareeddee fi boqottee baatuuf qophaa'e.",
       s1: "Sadarkaa Google", s2: "Yaada gaarii", s3: "Guyyoota torbanitti", s4: "Sa'aatii guyyaatti"
+    },
+    cert: {
+      eyebrow: "Ragaa fi Hayyama",
+      title: "Leenji'aa, <em>ragaa qabeessa</em>, amanamaa",
+      sub: "Abbaan qabeenyaa fi ogeessi rifeensaa keenya Demis Tadese leenjii Wahl Professional fudhateera, Elegance Hair Salon & Spa keessattis waggoota hedduuf hojjeteera. Dhiyeenyatti ilaaluuf ragaa kamiyyuu bani.",
+      wahl: { k: "Ragaa hirmaannaa", t: "Wahl Professional", d: "Leenjii ogeeyyii rifeensaa Wahl, Itoophiyaa 2023" },
+      elegance: { k: "Ragaa muuxannoo hojii", t: "Elegance Hair Salon & Spa", d: "Muraa rifeensaa, 2010–2016 (akka lakkoofsa Itoophiyaatti)" },
+      startup: { k: "Heritage'f kan kenname", t: "Sheger Entrepreneurs Association", d: "Beekamtii daldala haaraa milkaa'eef" },
+      edi: { k: "Ragaa hirmaannaa", t: "Entrepreneurship Development Institute", d: "Leenjii intarpiraanarshiippii, Onkoloolessa 2023" },
+      lic: { t: "Hayyama daldalaa seera qabeessa", d: "Biiroo Daldalaa Bulchiinsa Magaalaa Finfinnee" },
+      hyg: { t: "Ragaa qulqullinaa", d: "Abbaa Taayitaa Nyaataa fi Qorichaa Finfinnee" }
     },
     svc: {
       eyebrow: "Tajaajiloota",
@@ -218,7 +254,7 @@ window.I18N = {
       f3: { t: "Buna mi'aawaa", d: "Utuu eegduu bakka boqonnaa keenyatti buna haaraa dhugi." },
       f4: { t: "Hundaaf mijataa", d: "Seensa, paarkii fi mana fincaanii namoota wiilcheerii fayyadamaniif mijataa." }
     },
-    gal: { eyebrow: "Gaalarii", title: "Muraa haaraa fi <em>bakka keenya</em>" },
+    gal: { eyebrow: "Gaalarii", title: "Muraa haaraa fi <em>bakka keenya</em>", all: "Hunda", cuts: "Muraa rifeensaa", space: "Bakka keenya" },
     rev: {
       eyebrow: "Yaada Maamiltootaa",
       title: "Maamiltoonni keenya <em>maal jedhu</em>",

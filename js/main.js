@@ -218,24 +218,66 @@
       });
       card.addEventListener("mouseleave", () => { card.style.transform = ""; });
     });
+
+    // framed certificates: tilt with a moving glass reflection
+    $$(".cert").forEach((cert) => {
+      const frame = $(".cert__frame", cert);
+      cert.addEventListener("mousemove", (e) => {
+        const r = cert.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+        frame.style.setProperty("--gx", px * 100 + "%");
+        frame.style.transform = `perspective(900px) rotateX(${(0.5 - py) * 9}deg) rotateY(${(px - 0.5) * 11}deg) scale(1.02)`;
+      });
+      cert.addEventListener("mouseleave", () => { frame.style.transform = ""; });
+    });
+
+    // hero photos drift with the pointer
+    const layers = $$("[data-depth]");
+    $(".hero").addEventListener("mousemove", (e) => {
+      const dx = e.clientX / innerWidth - 0.5, dy = e.clientY / innerHeight - 0.5;
+      layers.forEach((l) => { l.style.translate = `${(-dx * l.dataset.depth).toFixed(1)}px ${(-dy * l.dataset.depth).toFixed(1)}px`; });
+    }, { passive: true });
   }
 
   /* ---------- gallery lightbox ---------- */
-  const lb = $("#lightbox"), lbImg = $("img", lb), items = $$(".bento__item");
-  let lbIndex = 0;
-  function openLB(i) {
-    lbIndex = (i + items.length) % items.length;
-    const it = items[lbIndex];
+  const lb = $("#lightbox"), lbImg = $("img", lb), lbCap = $(".lightbox__cap");
+  const bento = $(".bento"), shots = $$(".bento__item"), certs = $$(".cert");
+  let lbGroup = shots, lbIndex = 0, lbFrom = null;
+  function openLB(i, group = lbGroup) {
+    lbGroup = group;
+    lbIndex = (i + group.length) % group.length;
+    const it = group[lbIndex], cap = it.dataset.cap;
     lbImg.src = it.dataset.full; lbImg.alt = $("img", it).alt;
+    lbCap.innerHTML = "";
+    if (cap) [["b", "t"], ["span", "d"]].forEach(([tag, key]) => { const n = document.createElement(tag); n.textContent = t(`${cap}.${key}`); lbCap.append(n); });
+    const count = document.createElement("small"); count.textContent = `${lbIndex + 1} / ${group.length}`; lbCap.append(count);
+    if (!lb.hidden) return;
+    lbFrom = document.activeElement;
     lb.hidden = false; requestAnimationFrame(() => requestAnimationFrame(() => lb.classList.add("is-open")));
+    $(".lightbox__close").focus({ preventScroll: true });
     document.body.style.overflow = "hidden";
   }
-  function closeLB() { lb.classList.remove("is-open"); setTimeout(() => { lb.hidden = true; }, 350); document.body.style.overflow = ""; }
-  items.forEach((it, i) => it.addEventListener("click", () => openLB(i)));
+  function closeLB() { lb.classList.remove("is-open"); setTimeout(() => { lb.hidden = true; }, 350); document.body.style.overflow = ""; lbFrom?.focus({ preventScroll: true }); }
+  shots.forEach((it) => it.addEventListener("click", () => { const vis = shots.filter((s) => !s.hidden); openLB(vis.indexOf(it), vis); }));
+  certs.forEach((it, i) => it.addEventListener("click", () => openLB(i, certs)));
+
+  /* gallery filter */
+  const filterBtns = $$(".filters button");
+  filterBtns.forEach((btn) => btn.addEventListener("click", () => {
+    const cat = btn.dataset.filter;
+    const run = () => {
+      filterBtns.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+      shots.forEach((s) => { s.hidden = cat !== "all" && s.dataset.cat !== cat; s.classList.add("is-in"); });
+      bento.dataset.view = cat;
+    };
+    if (document.startViewTransition && !reduceMotion) document.startViewTransition(run); else run();
+  }));
+  shots.forEach((s, i) => { s.style.viewTransitionName = `shot-${i}`; });
+
   $(".lightbox__close").addEventListener("click", closeLB);
   $(".lightbox__prev").addEventListener("click", () => openLB(lbIndex - 1));
   $(".lightbox__next").addEventListener("click", () => openLB(lbIndex + 1));
-  lb.addEventListener("click", (e) => { if (e.target === lb) closeLB(); });
+  lb.addEventListener("click", (e) => { if (e.target === lb || e.target.classList.contains("lightbox__fig")) closeLB(); });
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") { if (!lb.hidden) closeLB(); if (menu.classList.contains("is-open")) toggleMenu(false); }
     if (lb.hidden) return;
@@ -324,6 +366,13 @@
     setSum("#sumService", state.service ? t(`svc.${state.service}.t`) : "");
     setSum("#sumDate", dateLabel());
     setSum("#sumTime", timeLabel());
+    updateProgress();
+  }
+  function updateProgress() {
+    const F = form.elements;
+    const done = [!!state.service, !!state.date, !!state.time, !!F.name.value.trim() && F.phone.value.replace(/\D/g, "").length >= 9];
+    $$(".bprog i").forEach((el, i) => el.classList.toggle("is-done", done[i]));
+    $$(".step", form).forEach((el, i) => el.classList.toggle("is-done", done[i]));
   }
 
   $$('input[name="service"]', form).forEach((inp) => inp.addEventListener("change", () => { state.service = inp.value; updateSummary(); clearError(); }));
@@ -377,7 +426,7 @@
     const sep = /iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent) ? "&" : "?";
     location.href = `sms:+${PHONE}${sep}body=${encodeURIComponent(msg)}`;
   });
-  $$(".field input").forEach((i) => i.addEventListener("input", () => { i.classList.remove("is-invalid"); clearError(); }));
+  $$(".field input").forEach((i) => i.addEventListener("input", () => { i.classList.remove("is-invalid"); clearError(); updateProgress(); }));
 
   /* ---------- init ---------- */
   $("#year").textContent = new Date().getFullYear();
