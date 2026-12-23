@@ -31,12 +31,13 @@
 
   <!-- Performance: preload hero, preconnect fonts -->
   <link rel="preload" as="image" href="assets/img/salon.webp" type="image/webp" fetchpriority="high"
-        imagesrcset="assets/img/salon-sm.webp 600w, assets/img/salon.webp 1100w" imagesizes="100vw">
+        imagesrcset="assets/img/salon-sm.webp 600w, assets/img/salon.webp 1100w" imagesizes="100vw" media="(min-width: 1081px)">
+  <link rel="preload" as="image" href="assets/img/barber.webp" type="image/webp" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Ethiopic:wght@400;500;700&family=Noto+Serif+Ethiopic:wght@600;700&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Ethiopic:wght@400;500;700&family=Noto+Serif+Ethiopic:wght@600;700&display=swap"></noscript>
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="stylesheet" href="css/style.css?v=5">
 
   <!-- Structured data for Google -->
   <script type="application/ld+json">
@@ -146,6 +147,7 @@
   <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
     <nav>
       <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#team" data-i18n="nav.team">Team</a>
       <a href="#certified" data-i18n="nav.certified">Certified</a>
       <a href="#services" data-i18n="nav.services">Services</a>
       <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
@@ -161,6 +163,7 @@
     <section class="hero" id="home">
       <div class="hero__bg" data-parallax="0.25">
         <picture>
+          <source media="(max-width: 1080px)" type="image/webp" srcset="assets/img/barber.webp">
           <source type="image/webp" srcset="assets/img/salon-sm.webp 600w, assets/img/salon.webp 1100w" sizes="100vw">
           <img src="assets/img/salon.webp" alt="Interior of Heritage Barber Shop with black leather barber chairs and arched mirrors" width="1100" height="1467" fetchpriority="high" decoding="async">
         </picture>
@@ -190,8 +193,7 @@
       </div>
 
       <div class="hero__stage" aria-hidden="true">
-        <div class="hero__photo hero__photo--back" data-depth="14"><img src="assets/img/vip-sm.webp" alt="" width="600" height="800" loading="lazy" decoding="async"></div>
-        <div class="hero__photo hero__photo--front" data-depth="30"><img src="assets/img/cut1.webp" alt="" width="800" height="1580" loading="lazy" decoding="async"></div>
+        <div class="hero__photo" data-depth="18"><img src="assets/img/barber.webp" alt="" width="720" height="930" decoding="async"></div>
         <div class="hero__badge" aria-hidden="true">
           <svg viewBox="0 0 200 200" class="hero__badge-ring">
             <defs><path id="circlePath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
@@ -237,6 +239,19 @@
             <div class="stat" data-reveal><b><span data-count="15">0</span><i>h</i></b><span data-i18n="about.s4">Open daily</span></div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="section team" id="team">
+      <div class="container team__grid">
+        <div class="team__text">
+          <p class="eyebrow" data-reveal><span class="line"></span><span data-i18n="team.eyebrow">Our Team</span></p>
+          <h2 class="h2" data-reveal data-i18n-html="team.title">The people <em>behind the chair</em></h2>
+          <p class="section__sub" data-reveal data-i18n="team.sub">From the welcome at reception to the final finish, our team looks after you at every step. Is there someone you like to see? Tell us when you book.</p>
+        </div>
+        <button type="button" class="team__photo team__photo--main" data-reveal data-full="assets/img/team1.webp"><img src="assets/img/team1.webp" srcset="assets/img/team1-sm.webp 640w, assets/img/team1.webp 1280w" sizes="(max-width: 900px) 92vw, 800px" alt="The Heritage Barbershop team of six at the reception desk, under the gold logo" width="1280" height="853" loading="lazy" decoding="async"></button>
+        <button type="button" class="team__photo team__photo--side" data-reveal data-full="assets/img/team2.webp"><img src="assets/img/team2-sm.webp" alt="The Heritage Barbershop team smiling beside a barber chair" width="640" height="427" loading="lazy" decoding="async"></button>
       </div>
     </section>
 
@@ -383,7 +398,7 @@
           <button class="bento__item bento__item--wide" data-reveal data-cat="space" data-full="assets/img/floor.webp"><img src="assets/img/floor.webp" alt="Main floor with rows of black barber chairs" width="1100" height="1467" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
           <button class="bento__item" data-reveal data-cat="cut" data-full="assets/img/cut2.webp"><img src="assets/img/cut2.webp" alt="Low fade with sponge-twist top and lined beard" width="800" height="1067" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
           <button class="bento__item" data-reveal data-cat="space" data-full="assets/img/vip.webp"><img src="assets/img/vip-sm.webp" alt="VIP private room with ambient lighting and wash station" width="600" height="800" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
-          <button class="bento__item bento__item--tall" data-reveal data-cat="space" data-full="assets/img/reception.webp"><img src="assets/img/reception-sm.webp" alt="Reception with gold Heritage Barber Shop logo" width="600" height="800" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
+          <button class="bento__item bento__item--tall" data-reveal data-cat="space" data-full="assets/img/reception2.webp"><img src="assets/img/reception2-sm.webp" alt="Reception with the gold Heritage Barber Shop logo and certificates on the wall" width="600" height="800" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
           <button class="bento__item" data-reveal data-cat="cut" data-full="assets/img/cut3.webp"><img src="assets/img/cut3.webp" alt="High-top fade with sharp line-up" width="800" height="1067" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
           <button class="bento__item" data-reveal data-cat="space" data-full="assets/img/salon.webp"><img src="assets/img/salon-sm.webp" alt="Grooming products shelf and barber stations" width="600" height="800" loading="lazy" decoding="async"><span class="bento__zoom">+</span></button>
         </div>
@@ -518,6 +533,7 @@
       </div>
       <div>
         <h4 data-i18n="ft.links">Explore</h4>
+        <a href="#team" data-i18n="nav.team">Team</a>
         <a href="#certified" data-i18n="nav.certified">Certified</a>
         <a href="#services" data-i18n="nav.services">Services</a>
         <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
@@ -558,7 +574,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/i18n.js?v=3" defer></script>
-  <script src="js/main.js?v=4" defer></script>
+  <script src="js/i18n.js?v=4" defer></script>
+  <script src="js/main.js?v=5" defer></script>
 </body>
 </html>

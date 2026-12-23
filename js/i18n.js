@@ -5,7 +5,7 @@ window.I18N = {
       title: "Heritage Barber Shop | Premium Men's Barber in Addis Ababa · Book Online",
       desc: "Heritage Barber Shop on Cameroon St, Addis Ababa — precision fades, hot-razor shaves, beard sculpting, shampoo & scalp treatment and a private VIP suite. Rated 4.9★ by 202 clients. Open daily 7 AM–10 PM."
     },
-    nav: { about: "About", certified: "Certified", services: "Services", gallery: "Gallery", reviews: "Reviews", contact: "Contact", book: "Book Now" },
+    nav: { about: "About", team: "Team", certified: "Certified", services: "Services", gallery: "Gallery", reviews: "Reviews", contact: "Contact", book: "Book Now" },
     hero: {
       eyebrow: "Premium Men's Grooming · Addis Ababa",
       t1: "Sharp cuts.",
@@ -25,6 +25,11 @@ window.I18N = {
       p1: "Heritage Barber Shop is a men's grooming studio in the heart of Addis Ababa, located in Amnen Apartment on Cameroon Street. Our skilled barbers combine classic techniques with modern style to give every client a cut that fits who they are.",
       p2: "From fresh razors and strict hygiene to great coffee and a private VIP suite, every detail is designed so you walk out looking sharp and feeling relaxed.",
       s1: "Google rating", s2: "Happy reviews", s3: "Days a week", s4: "Open daily"
+    },
+    team: {
+      eyebrow: "Our Team",
+      title: "The people <em>behind the chair</em>",
+      sub: "From the welcome at reception to the final finish, our team looks after you at every step. Is there someone you like to see? Tell us when you book."
     },
     cert: {
       eyebrow: "Certified & Licensed",
@@ -103,7 +108,7 @@ window.I18N = {
       title: "ሄሪቴጅ ባርበር ሾፕ | በአዲስ አበባ ምርጥ የወንዶች ፀጉር ቤት · በኦንላይን ቀጠሮ ይያዙ",
       desc: "ሄሪቴጅ ባርበር ሾፕ — ካሜሩን ጎዳና፣ አዲስ አበባ። ፌድ፣ በምላጭ መላጨት፣ የጢም ማስተካከያ፣ ሻምፖና የራስ ቆዳ ህክምና እና የቪአይፒ ክፍል። በ202 ደንበኞች 4.9★። በየቀኑ ክፍት።"
     },
-    nav: { about: "ስለ እኛ", certified: "ሰርተፊኬት", services: "አገልግሎቶች", gallery: "ጋለሪ", reviews: "አስተያየቶች", contact: "አድራሻ", book: "ቀጠሮ ይያዙ" },
+    nav: { about: "ስለ እኛ", team: "ቡድናችን", certified: "ሰርተፊኬት", services: "አገልግሎቶች", gallery: "ጋለሪ", reviews: "አስተያየቶች", contact: "አድራሻ", book: "ቀጠሮ ይያዙ" },
     hero: {
       eyebrow: "ዘመናዊ የወንዶች ፀጉር ቤት · አዲስ አበባ",
       t1: "ጥርት ያለ ቁርጥ።",
@@ -123,6 +128,11 @@ window.I18N = {
       p1: "ሄሪቴጅ ባርበር ሾፕ በአዲስ አበባ እምብርት፣ ካሜሩን ጎዳና በአምነን አፓርትመንት ውስጥ የሚገኝ የወንዶች የውበት ማዕከል ነው። ባለሙያ ፀጉር አስተካካዮቻችን የቆየውን ጥበብ ከዘመናዊ ስታይል ጋር በማዋሃድ ለእያንዳንዱ ደንበኛ የሚስማማ ቁርጥ ያቀርባሉ።",
       p2: "ከአዲስ ምላጭና ጥብቅ ንፅህና እስከ ጣፋጭ ቡናና የግል ቪአይፒ ክፍል ድረስ፣ እያንዳንዱ ዝርዝር ያማረና የተዝናና ሆነው እንዲወጡ ተደርጎ ተዘጋጅቷል።",
       s1: "የGoogle ደረጃ", s2: "ግምገማዎች", s3: "ቀናት በሳምንት", s4: "ሰዓታት በቀን"
+    },
+    team: {
+      eyebrow: "ቡድናችን",
+      title: "ከወንበሩ <em>ጀርባ</em> ያሉ ሰዎች",
+      sub: "ከእንግዳ መቀበያው አቀባበል እስከ መጨረሻው አጨራረስ ድረስ ቡድናችን በእያንዳንዱ ደረጃ ይንከባከብዎታል። የሚመርጡት ባለሙያ ካለ ቀጠሮ ሲይዙ ይንገሩን።"
     },
     cert: {
       eyebrow: "ሰርተፊኬትና ፈቃድ",
@@ -201,7 +211,7 @@ window.I18N = {
       title: "Heritage Barber Shop | Mana Rifeensaa Dhiirotaa Finfinnee · Beellama Toora Interneetiin",
       desc: "Heritage Barber Shop — Daandii Kaameruun, Finfinnee. Faadii, haaduu, areeda miidhagsuu, shaampoo fi yaala gogaa mataa, akkasumas kutaa VIP. Maamiltoota 202n 4.9★. Guyyaa hunda banaadha."
     },
-    nav: { about: "Waa'ee Keenya", certified: "Ragaa", services: "Tajaajila", gallery: "Gaalarii", reviews: "Yaada", contact: "Quunnamtii", book: "Beellama Qabadhu" },
+    nav: { about: "Waa'ee Keenya", team: "Garee", certified: "Ragaa", services: "Tajaajila", gallery: "Gaalarii", reviews: "Yaada", contact: "Quunnamtii", book: "Beellama Qabadhu" },
     hero: {
       eyebrow: "Miidhagina Dhiirotaa Sadarkaa Olaanaa · Finfinnee",
       t1: "Muraa qulqulluu.",
@@ -221,6 +231,11 @@ window.I18N = {
       p1: "Heritage Barber Shop giddu-gala Finfinnee, Daandii Kaameruun irratti, Amnen Apartment keessatti kan argamu mana miidhagina dhiirotaati. Ogeeyyiin rifeensa keenyaa mala durii fi akkaataa ammayyaa walitti makuun maamila hundaaf muraa isaaf ta'u kennu.",
       p2: "Haaduu haaraa fi qulqullina cimaa irraa kaasee hanga buna mi'aawaa fi kutaa VIP dhuunfaatti, wanti hundi akka ati bareeddee fi boqottee baatuuf qophaa'e.",
       s1: "Sadarkaa Google", s2: "Yaada gaarii", s3: "Guyyoota torbanitti", s4: "Sa'aatii guyyaatti"
+    },
+    team: {
+      eyebrow: "Garee Keenya",
+      title: "Namoota <em>teessoo duuba</em> jiran",
+      sub: "Simannaa irraa kaasee hanga xumuraatti, gareen keenya sadarkaa hundatti si kunuunsa. Ogeessa filattu yoo qabaatte, yeroo beellama qabattu nutti himi."
     },
     cert: {
       eyebrow: "Ragaa fi Hayyama",

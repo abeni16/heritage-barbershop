@@ -259,6 +259,8 @@
   }
   function closeLB() { lb.classList.remove("is-open"); setTimeout(() => { lb.hidden = true; }, 350); document.body.style.overflow = ""; lbFrom?.focus({ preventScroll: true }); }
   shots.forEach((it) => it.addEventListener("click", () => { const vis = shots.filter((s) => !s.hidden); openLB(vis.indexOf(it), vis); }));
+  const team = $$(".team__photo");
+  team.forEach((it, i) => it.addEventListener("click", () => openLB(i, team)));
   certs.forEach((it, i) => it.addEventListener("click", () => openLB(i, certs)));
 
   /* gallery filter */
